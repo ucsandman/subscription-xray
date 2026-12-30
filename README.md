@@ -8,6 +8,10 @@ The page's own content-security policy sets `connect-src 'none'`, so the browser
 _blocks_ it from talking to a network at all. That is not a promise in the marketing
 copy; it is a rule the browser enforces.
 
+Checking an expense report too? [Receipt Recon](https://github.com/ucsandman/receipt-recon)
+matches spreadsheet rows to receipt PDFs in your browser. Use this tool for recurring
+bank charges and that one for receipt evidence. Each opens its own files locally.
+
 ## Run it
 
 ```bash
